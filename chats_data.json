@@ -1,0 +1,672 @@
+{
+  "chats": {
+    "1": {
+      "name": "What are the eligibility ...",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What are the eligibility criteria for a personal loan?"
+        },
+        {
+          "role": "assistant",
+          "content": "The eligibility criteria for a personal loan may vary depending on the lender and the type of loan. However, here are some common eligibility criteria:\n\n1. **Age**: Typically, lenders require applicants to be at least 21 years old (for unsecured loans) or 25-30 years old (for secured loans) to apply for a personal loan.\n2. **Income**: Lenders typically require a minimum income of \u20b915,000 to \u20b930,000 per month (or \u20b918 lakhs to \u20b936 lakhs per annum) to ensure the borrower can afford the loan repayments.\n3. **Credit Score**: A good credit score is essential for personal loans. Most lenders require a minimum credit score of 600-700, although some may be more lenient or stricter depending on their policies.\n4. **Employment Stability**: Lenders often prefer borrowers with stable employment, a steady income, and a proven work history.\n5. **Debt-to-Income Ratio (DTR)**: The DTR is the ratio of total debt obligations to gross monthly income. A lower DTR (ideally less than 50%) is generally preferred by lenders.\n6. **Address Proof**: Borrowers must provide proof of address, such as a utility bill or rental agreement, to demonstrate their residence and identity.\n7. **Identity Proof**: Lenders require government-issued ID, such as an Aadhaar card, PAN card, or passport, to verify the borrower's identity.\n\nKeep in mind that these are general eligibility criteria, and specific requirements may vary depending on the lender, loan amount, and type of loan. It's essential to check with the lender directly for their specific terms and conditions.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! I'm here to help you understand banking concepts. What would you like to know about? Bank accounts, loans, EMI, interest rates, or something else?"
+        },
+        {
+          "role": "user",
+          "content": "hello"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! Welcome to our banking assistance service. How can I help you today? Do you have any questions about bank accounts, loans, credit cards, or something else?"
+        },
+        {
+          "role": "user",
+          "content": "What is IMPS?"
+        },
+        {
+          "role": "assistant",
+          "content": "IMPS stands for Immediate Credit Transfer System. It's a fast and secure method of transferring money from one bank account to another in real-time.\n\nHere's how it works:\n\n1. One person initiates the transfer by filling out the beneficiary details, including the account number and IFSC code (the code used for identification of branches) of the recipient.\n2. The sender's bank receives the request and verifies the details.\n3. Once verified, the money is debited from the sender's account immediately, and credited to the recipient's account instantly.\n\nIMPS allows for transactions between banks that do not have a physical branch in each other's jurisdictions, which facilitates cross-border transactions.\n\nBenefits of IMPS include:\n\n* Fast transaction processing (usually within seconds)\n* Wide coverage across India\n* Secure and reliable\n\nTo use IMPS, you need to have a bank account with a participating bank, an active mobile number or email ID for receiving SMS/emails, and the recipient's details ready. You can initiate an IMPS transaction through your bank's website, mobile app, or by visiting a branch.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "number of users of sbi bank"
+        },
+        {
+          "role": "assistant",
+          "content": "As of my knowledge cutoff in 2023, State Bank of India (SBI) is one of the largest banks in India, with a significant number of customers.\n\nAccording to the Reserve Bank of India (RBI), as of March 2022, SBI had:\n\n* Total customers: Over 440 million\n* Personal banking customers: Over 380 million\n* Corporate/Non-Individual customers: Over 60 million\n\nSBI has a vast network of over 24,000 branches and over 66,000 ATMs across India, with a significant presence in various parts of the country.\n\nPlease note that these numbers may have changed since my knowledge cutoff date. For the most up-to-date information, I recommend visiting SBI's official website or contacting their customer care service.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "telangana"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I answer **only banking-related questions**.\n\nPlease ask about accounts, loans, EMI, or transfers.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "dsa roadmap"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I answer **only banking-related questions**.\n\nPlease ask about accounts, loans, EMI, or transfers.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "What is interest rate?"
+        },
+        {
+          "role": "assistant",
+          "content": "An interest rate is the cost of borrowing money, expressed as a percentage of the principal amount borrowed. It's the fee charged by lenders to borrowers for using their money.\n\nFor example, if you borrow $1,000 at an annual interest rate of 10%, you'll be required to pay back $1,100 after one year (the original $1,000 plus $100 in interest).\n\nInterest rates can vary depending on factors such as:\n\n* Type of loan or account (e.g., credit card, mortgage, savings)\n* Creditworthiness of the borrower\n* Economic conditions\n* Market trends\n\nUnderstanding interest rates is essential for making informed decisions about borrowing and managing your finances.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "What is interest rate?"
+        },
+        {
+          "role": "user",
+          "content": "What is CIBIL score?"
+        },
+        {
+          "role": "assistant",
+          "content": "An interest rate is the cost of borrowing money, expressed as a percentage. It's the fee charged by a lender to you when you borrow their money. In simple terms, if you have a savings account or a loan with a bank, and the interest rate is 2%, for example, that means you'll earn 2% on your deposited amount over time, or pay 2% as an extra cost on your borrowed amount.\n\nInterest rates can vary depending on the type of account, loan, or financial product. For instance:\n\n- Higher interest rates might be offered on savings accounts to reward customers for keeping their money with the bank.\n- Lower interest rates might be charged on loans to encourage borrowers to repay their debts.\n\nUnderstanding interest rates is essential when managing your finances and making informed decisions about borrowing and saving.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "assistant",
+          "content": "A CIBIL (Credit Information Bureau India Limited) score, also known as an Equifax score, is a three-digit number that represents an individual's or business's creditworthiness. It's calculated based on their credit history and repayment behavior, and it plays a significant role in determining the likelihood of lending or credit approval.\n\nThe CIBIL score ranges from 300 to 900, with higher scores indicating better credit health. Here's a general breakdown of CIBIL score ranges:\n\n- 600-900: Good credit\n- 500-599: Fair credit\n- 300-499: Poor credit\n\nA good CIBIL score can lead to:\n\n* Lower interest rates on loans and credit cards\n* Easier access to credit\n* Better loan terms\n\nOn the other hand, a poor CIBIL score may result in:\n\n* Higher interest rates\n* Stricter lending criteria\n* Difficulty obtaining credit or loans\n\nMaintaining a healthy CIBIL score is crucial for individuals and businesses looking to manage their finances effectively and access credit at favorable rates.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911676.970669
+    },
+    "2": {
+      "name": "What are the eligibility crite...",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What are the eligibility criteria for a personal loan?"
+        },
+        {
+          "role": "assistant",
+          "content": "The eligibility criteria for a personal loan may vary depending on the lender, but here are some common requirements:\n\n1. **Age**: Typically, lenders require applicants to be at least 21 years old (in some cases, 25-30 years old) and no older than 60 years.\n2. **Income**: A stable income is essential, with a minimum monthly income of \u20b915,000-\u20b950,000 or more, depending on the lender.\n3. **Credit Score**: A good credit score (typically above 700-750) can improve loan eligibility and interest rates.\n4. **Employment Status**: Most lenders require borrowers to be employed for at least 2 years, with a steady income stream.\n5. **Identification Documents**: Valid government-issued IDs (e.g., PAN card, Aadhaar card), proof of address, and identification documents are usually required.\n6. **Collateral**: Depending on the loan amount, some lenders may require collateral, such as a fixed deposit or other assets.\n7. **Debt-to-Income Ratio**: Borrowers with high debt-to-income ratios (i.e., excessive borrowings compared to income) might be rejected for personal loans.\n\nKeep in mind that these are general guidelines and specific requirements may vary depending on the lender and loan product.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911676.9706717
+    },
+    "3": {
+      "name": "Explain EMI calculation for a ...",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain EMI calculation for a home loan with example."
+        },
+        {
+          "role": "assistant",
+          "content": "EMI (Equated Monthly Installment) is the monthly payment made by a borrower to repay a loan, in this case, a home loan. The EMI calculation involves several factors:\n\n1. **Loan Amount**: The amount borrowed from the bank.\n2. **Interest Rate**: The interest rate charged on the loan, typically expressed as an annual percentage (APR).\n3. **Repayment Tenor**: The number of years the borrower has to repay the loan.\n\nThe formula for calculating EMI is:\n\nEMI = [P x R(1 + R)^n] / [(1 + R)^n \u2013 1]\n\nWhere:\n- P = Loan Amount\n- R = Monthly Interest Rate (APR / 12)\n- n = Number of Payments (Repayment Tenor in years \\* 12)\n\nLet's use an example to illustrate this:\n\n**Example:**\n\nSuppose Rohan borrows \u20b920 lakhs (2,00,000) at an interest rate of 8% per annum for a repayment tenor of 10 years. To calculate his monthly EMI:\n\n1. Convert the annual interest rate to a monthly interest rate:\nMonthly Interest Rate = 8%/year / 12 months/year = 0.00667 (approximately)\n2. Calculate the number of payments:\nRepayment Tenor = 10 years \\* 12 months/year = 120 months\n3. Plug in the values into the EMI formula:\n\nEMI = [20,00,000 x 0.00667(1 + 0.00667)^120] / [(1 + 0.00667)^120 \u2013 1]\nEMI \u2248 \u20b92,19,119\n\nSo, Rohan's monthly EMI for a home loan of \u20b920 lakhs with an 8% interest rate over 10 years would be approximately \u20b92,19,119.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "number of users of sbi bank"
+        },
+        {
+          "role": "assistant",
+          "content": "As of my knowledge cutoff in 2023, State Bank of India (SBI) is the largest banking institution in India, serving a vast customer base.\n\nAccording to SBI's latest available data, as of March 2022:\n\n* The total number of customers (account holders) with SBI is over 440 million.\n* This represents approximately 28.8% of all account holders in India.\n* SBI has a vast network of over 24,000 branches and over 66,000 ATMs across the country.\n\nPlease note that these numbers may have changed since my knowledge cutoff date, and I recommend visiting the official website of State Bank of India or other reliable sources for the most up-to-date information.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "number of users of sbi bank"
+        },
+        {
+          "role": "assistant",
+          "content": "As of my knowledge cutoff in 2023, State Bank of India (SBI) is the largest bank in India, serving a vast customer base.\n\nAccording to SBI's latest available data, the bank has:\n\n* Over 532 million account holders across various product categories, including savings accounts, current accounts, credit cards, and more.\n* More than 29 crore (290 million) mobile banking users through its SBI YONO app and other digital platforms.\n* A large customer base with over 1.5 billion unique transactions every month.\n\nPlease note that these numbers are subject to change and might have updated since my knowledge cutoff date."
+        },
+        {
+          "role": "user",
+          "content": "loans"
+        },
+        {
+          "role": "assistant",
+          "content": "**Overview of Loans**\n\nA loan is a type of credit provided by a bank or other lender to an individual or business, where the borrower agrees to repay the borrowed amount, plus interest, over a specified period.\n\n**Types of Loans**\n\n1. **Personal Loan**: A personal loan is a type of loan that can be used for any purpose, such as paying off debts, financing a major purchase, or covering unexpected expenses.\n2. **Home Loan**: A home loan, also known as a mortgage, is a type of loan that allows individuals to borrow money to purchase a house or property.\n3. **Business Loan**: A business loan is a type of loan provided to businesses to help them cover operational costs, invest in expansion, or repay existing debts.\n4. **Car Loan**: A car loan is a type of loan that allows individuals to borrow money to purchase a vehicle.\n\n**Loan Process**\n\nThe process of taking out a loan typically involves the following steps:\n\n1. **Application**: The borrower submits an application for a loan, providing personal and financial information.\n2. **Credit Check**: The lender conducts a credit check to assess the borrower's creditworthiness.\n3. **Loan Amount and Repayment Terms**: The lender determines the loan amount and repayment terms, including interest rate, repayment schedule, and tenure.\n4. **Approval and Disbursal**: If approved, the lender disburses the loan amount, and the borrower receives it.\n\n**Key Loan Concepts**\n\n1. **Interest Rate**: The interest rate is the percentage at which interest is charged on the loan amount.\n2. **EMI (Equated Monthly Installment)**: EMI is the monthly payment made by the borrower to repay the loan, which includes both principal and interest.\n3. **Repayment Tenure**: The repayment tenure is the period over which the borrower repays the loan.\n\n**Tips for Borrowers**\n\n1. **Check Interest Rates**: Compare interest rates from different lenders to find the best deal.\n2. **Understand Repayment Terms**: Ensure you understand the repayment terms, including EMI amount and schedule.\n3. **Consider Fees**: Check if there are any fees associated with the loan, such as prepayment penalties or processing fees.\n\n**This is general information and not financial advice.**"
+        },
+        {
+          "role": "user",
+          "content": "namaste"
+        },
+        {
+          "role": "assistant",
+          "content": "Namaskar! Welcome to our banking assistance. How can I help you today? Do you have any specific questions about bank accounts, loans, EMI, or other banking-related topics?"
+        },
+        {
+          "role": "user",
+          "content": "maximium  transactions done this year in the sbi bank"
+        },
+        {
+          "role": "assistant",
+          "content": "I don't have real-time access to current data on maximum transactions done by SBI Bank this year. However, I can provide some general information about transaction limits and features offered by SBI Bank.\n\nSBI Bank offers various transaction limit options for its customers, including:\n\n1. **Basic Savings Account**: Allows a maximum of 500 transactions per month.\n2. **Classic Savings Account**: Offers up to 5,000 transactions per month with a higher balance threshold.\n3. **Yupica Savings Account**: Designed for young adults, it allows up to 10,000 transactions per month.\n\nThese transaction limits are subject to change and may vary based on individual account requirements and usage patterns.\n\nAdditionally, SBI Bank also offers various digital payment solutions like:\n\n1. **IMPS (Immediate Payment Service)**: Allows users to send and receive money instantly across banks.\n2. **NEFT (National Electronic Fund Transfer)**: Enables fund transfers between accounts within a 24-hour window.\n3. **RTGS (Real-Time Gross Settlement)**: A fast and secure fund transfer system for larger transactions.\n\nPlease note that these features and transaction limits are subject to change, and it's always best to check with your bank or visit their website for the most up-to-date information.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "hello"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! Welcome to our banking services. How can I assist you today? Are you looking to open a bank account, apply for a loan, or need help with any other banking-related query?"
+        },
+        {
+          "role": "user",
+          "content": "Explain EMI calculation for a home loan with example."
+        },
+        {
+          "role": "assistant",
+          "content": "EMI (Equated Monthly Installment) calculation for a home loan involves several factors, including the loan amount, interest rate, tenure, and monthly repayment frequency.\n\nHere's a step-by-step explanation of how to calculate EMI:\n\n**Formula:**\n\n1. First, calculate the total interest paid over the loan period using the formula:\n   Interest = (Principal x Rate) / 100 x Time\n   where Principal is the loan amount, Rate is the annual interest rate, and Time is the tenure in years.\n\n2. Then, subtract the interest from the monthly repayment amount to get the EMI:\n\nEMI = (Total Amount Paid) / Number of Payments\n\n3. The total amount paid can be calculated by adding the interest and principal:\n   Total Amount Paid = Interest + Principal\n   where Principal is the loan amount minus the outstanding balance after each payment.\n\n**Example:**\n\nSuppose you take a home loan for \u20b9 10 lakhs (1,00,000) with an annual interest rate of 8% and a tenure of 15 years. The monthly repayment frequency is 12 months per year.\n\nUsing the formula, we calculate:\n\n1. Interest = (\u20b9 1,00,000 x 8%) / 100 x 15\n   = \u20b9 96,000\n\n2. EMI = (\u20b9 1,00,000 + \u20b9 96,000) / 180 months\n   = \u20b9 9,300 per month\n\nSo, your monthly EMI would be \u20b9 9,300 for the next 15 years.\n\n**Note:**\n\nThis is a simplified example and actual EMI calculations may vary depending on individual circumstances. Factors such as prepayment penalties, late payment charges, or other loan terms can affect the overall EMI amount.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! I'm here to help you understand various banking concepts. How can I assist you today? Do you have a specific question about bank accounts, loans, EMI, or any other banking topic?"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! I'm here to help you understand various banking concepts. What would you like to know about? Bank accounts, loans, EMI, interest rates, or something else?"
+        },
+        {
+          "role": "user",
+          "content": "number of users of sbi bank"
+        },
+        {
+          "role": "assistant",
+          "content": "As of my knowledge cutoff in 2023, SBI Bank has a massive customer base. According to the latest available data, SBI Bank has:\n\n* Over 440 million customers across its vast network of branches and ATMs.\n* A market share of approximately 30% in the Indian banking industry.\n\nThis makes SBI Bank one of the largest banks in India, with a significant presence in both rural and urban areas. The bank offers a wide range of services, including savings accounts, current accounts, credit cards, loans, and investment products, making it a one-stop destination for individuals and businesses alike.\n\nPlease note that these numbers may have changed since my knowledge cutoff date.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911676.9706733
+    },
+    "4": {
+      "name": "show previous transactions",
+      "messages": [
+        {
+          "role": "user",
+          "content": "show previous transactions"
+        },
+        {
+          "role": "assistant",
+          "content": "I'd be happy to explain how you can view previous transactions on your bank account.\n\n**What are previous transactions?**\n\nPrevious transactions refer to all the debit and credit entries made to your bank account over a specific period of time, usually shown in reverse chronological order (newest first).\n\n**How to view previous transactions:**\n\nThe steps to view previous transactions may vary depending on your bank's online banking platform or mobile app. Here are the general steps:\n\n1. **Log in**: Open your bank's website or mobile app and log in to your account using your username and password.\n2. **Account dashboard**: Once logged in, you'll see an overview of your account balance and transactions.\n3. **Transaction history**: Look for a section labeled \"Transaction History\" or \"Statement\" where you can view all the previous transactions.\n4. **Date range**: You may be able to select a date range (e.g., last 30 days, last month) to filter your transaction history.\n\n**What information will you see?**\n\nOn the transaction history page, you'll typically see:\n\n* Date and time of each transaction\n* Type of transaction (debit/credit)\n* Amount involved\n* Description or reference number for the transaction\n\nYou can use this information to:\n\n* Check if any transactions were unauthorized\n* Verify your account balance\n* Plan your expenses and income\n\n**Note:** Some banks may not display all previous transactions online due to security concerns. If you're unable to view your full transaction history, you can contact your bank's customer service for assistance.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911676.970674
+    },
+    "5": {
+      "name": "hello",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! I'm here to help you understand banking concepts and answer any questions you may have. What would you like to know about today? Are you looking to open a bank account, learn more about loan options, or perhaps understand how EMI works?"
+        },
+        {
+          "role": "user",
+          "content": "what are the documents required to open a bank account"
+        },
+        {
+          "role": "user",
+          "content": "what are the documents required to open a bank account"
+        },
+        {
+          "role": "assistant",
+          "content": "To open a bank account, you typically need to provide some basic identification documents and other supporting papers. The specific documents required may vary depending on the bank and your location, but here are some common ones:\n\n**Identification Documents:**\n\n1. **Valid Government-Issued ID**: A national identity card (e.g., Aadhaar Card), driver's license, passport, or any other government-issued photo ID.\n2. **Address Proof**: A utility bill, rent agreement, or a government-issued document showing your residential address.\n\n**Additional Documents (may be required):**\n\n1. **Income Proof**: Your employment certificate, payslip, or proof of business income (if opening a corporate account).\n2. **Residence Proof**: If you're renting an apartment, provide the lease agreement or a no-objection certificate from your landlord.\n3. **Age Proof**: A birth certificate, marriage certificate, or any other document that proves your age.\n\n**Other Requirements:**\n\n1. **Social Security Number (SSN)**: In some countries, a social security number is required to open a bank account.\n2. **Tax Identification Number (TIN)**: If you're opening an account in a country with a tax identification system, you may need to provide your TIN.\n\n**Digital Banking (optional):**\n\nIf you want to apply for a digital banking account, you may need to:\n\n1. **Mobile Number Verification**: Provide a valid mobile number to receive SMS-based verification codes.\n2. **Email ID Verification**: Create an email ID and verify it through the bank's online platform.\n\nPlease note that this list is not exhaustive, and specific requirements might vary depending on your location, bank, or account type.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "what are the documents required to open a bank account"
+        },
+        {
+          "role": "assistant",
+          "content": "To open a bank account in India, you will typically need to provide the following documents:\n\n1. **Identity Proof**: A valid government-issued ID that proves your identity, such as:\n\t* Aadhaar Card\n\t* PAN Card\n\t* Passport\n\t* Voter ID\n\t* Driving License\n2. **Address Proof**: Documents that prove your residential address, such as:\n\t* Utility Bills (electricity, water, gas, or internet)\n\t* Bank Statement\n\t* Rent Agreement\n\t* Property Tax Receipt\n3. **Age Proof**: Documents that prove your age, such as:\n\t* Birth Certificate\n\t* School Leaving Certificate\n\t* College Leaving Certificate (if applicable)\n4. **Income Proof**: Documents that prove your income, such as:\n\t* Salary Slip (for salaried employees)\n\t* Proof of Business Income (for self-employed individuals or business owners)\n5. **Social Security Number** (optional): For NRIs (Non-Resident Indians) or foreign nationals, a valid passport and visa are also required.\n\nSome banks may also require additional documents, such as:\n\n* **Ration Card**: For those who receive ration facilities under the government's Antyodaya Anna Yojana (AAY)\n* **Pensioner Certificate**: For pensioners\n* **Divorce/Court Order**: For individuals who have been divorced or have a court order that affects their financial status\n\nIt's essential to check with your bank for specific requirements, as they may vary. Additionally, some banks offer online account opening services, which can be convenient and faster.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "assistant",
+          "content": "To open a bank account, you typically need to provide some basic identification documents and other supporting papers. These may vary slightly depending on the bank's requirements, but here are the common documents required:\n\n**Personal Documents:**\n\n1. **Valid Government-issued ID**: This can be an:\n\t* Passport\n\t* PAN (Permanent Account Number) card\n\t* Aadhaar card (for Indian citizens)\n\t* Driving license\n2. **Address Proof**: You'll need to provide one of the following documents to prove your residential address:\n\t* Utility bills (electricity, gas, water, or internet)\n\t* Rent agreement or lease deed\n\t* Property tax receipt\n3. **Income Proof**: To verify your income, you may be required to submit one of the following documents:\n\t* Pay stubs\n\t* Bank statements\n\t* Salary slips\n\t* Tax returns (in some cases)\n\n**Additional Documents (if applicable):**\n\n1. **Proof of Residency (for NRI or foreign account holders)**: A copy of your visa, work permit, or other relevant documentation.\n2. **Business documents (for business accounts)**: Business registration documents, tax ID number, and proof of business ownership.\n3. **Identity Documents for Joint Account Holders**: If you're opening a joint account with someone else, both individuals will need to provide the required documents.\n\n**Online Account Opening:**\n\nIf you're opening an account online, some banks may only require:\n\n1. A valid government-issued ID\n2. Your mobile number and email address\n\nHowever, it's essential to check the bank's specific requirements before proceeding with the online application process.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "Error talking to Ollama: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C416DAF8C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "Error talking to Ollama: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001737AA7B8C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "Error talking to Ollama: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! How can I assist you today? Are you looking to learn more about banking concepts, such as bank accounts, loans, or payment methods? Or perhaps you have a specific question or concern about your finances? I'm here to provide helpful information and guidance."
+        }
+      ],
+      "last_accessed": 1765911676.9706743
+    },
+    "7": {
+      "name": "hi",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! I'm here to help you understand banking concepts and provide guidance on various financial topics. What would you like to know about? Bank accounts, loans, EMI, interest rates, or something else?"
+        },
+        {
+          "role": "user",
+          "content": "What is a fixed deposit (FD)?"
+        },
+        {
+          "role": "assistant",
+          "content": "Error talking to Ollama: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        {
+          "role": "user",
+          "content": "who is prime minister"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I am designed to answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Interest rates\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911676.9706752
+    },
+    "8": {
+      "name": "A savings account?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is a savings account?"
+        },
+        {
+          "role": "assistant",
+          "content": "A savings account is a type of deposit account offered by banks that allows individuals to save money over time. It is designed to help people set aside money for short-term or long-term goals, such as building an emergency fund, saving for a big purchase, or retirement.\n\nWith a savings account, you can typically:\n\n1. Earn interest on your deposited funds, which can help your money grow over time.\n2. Access your money when needed, usually through checks, debit cards, or online banking.\n3. Make deposits and withdrawals using a checkbook, ATM, or mobile app.\n4. Choose from various account types, such as traditional savings accounts, high-yield savings accounts, or money market accounts.\n\nSavings accounts are generally low-risk investments, making them an attractive option for those looking to save money without exposing themselves to significant risk.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911676.9706755
+    },
+    "10": {
+      "name": "Neft, rtgs and imps?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Difference between NEFT, RTGS and IMPS?"
+        },
+        {
+          "role": "assistant",
+          "content": "In India, NEFT, RTGS, and IMPS are three popular payment systems used for transferring funds between banks. Here's a brief overview of each:\n\n1. **NEFT (National Electronic Fund Transfer)**: \n   - An online payment system that allows individuals to transfer funds from their account using the internet.\n   - Funds can be transferred across various bank accounts, both within and outside the country.\n   - A minimal processing fee is applied by the transferring bank for this service.\n\n2. **RTGS (Real Time Gross Settlement)**:\n   - Another online payment system that enables instant transfers of funds between banks.\n   - Unlike NEFT, RTGS provides higher transaction limits compared to the minimum limit set by NEFT.\n   - RTGS operates on a real-time basis and requires both parties to be available during the transaction.\n\n3. **IMPS (Instant Money Transfer Service)**:\n   - A low-cost payment system that allows users to transfer funds instantly between participating banks using mobile phones, internet or other devices.\n   - Allows for higher limits compared to NEFT, with a minimal processing fee applied by the transferring bank.\n   - Funds are transferred in real-time and can be tracked.\n\nIn summary, while all three systems enable online fund transfers, RTGS offers higher transaction limits than both NEFT and IMPS. The choice between these options often depends on individual requirements and the specific needs of the transaction."
+        },
+        {
+          "role": "user",
+          "content": "pm modi ji"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I answer **only banking-related questions**.\n\nPlease ask about accounts, loans, EMI, or transfers.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911693.825495
+    },
+    "14": {
+      "name": "What about telugu",
+      "messages": [
+        {
+          "role": "user",
+          "content": "what about telugu"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I answer **only banking-related questions**.\n\nPlease ask about bank accounts, loans, EMI, deposits, or transfers.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "What is EMI and how is it calculated?"
+        },
+        {
+          "role": "assistant",
+          "content": "EMI stands for Equated Monthly Installment, which is a repayment plan used in various types of loans such as personal loans, car loans, home loans, and credit card loans. It's essentially the monthly amount that an individual agrees to pay towards their loan over its entire term.\n\nThe calculation of EMI typically involves two main factors:\n\n1. **Loan Amount**: The total amount borrowed.\n2. **Interest Rate** (or **Rate of Interest**): The percentage rate at which interest is charged on the loan.\n3. **Tenure** (or **Loan Period**): The number of months or years over which the loan is to be repaid.\n\nThe EMI formula can be calculated using a simple formula:\n\nEMI = (P * R * (1 + R)^n) / ((1 + R)^n \u2013 1)\n\nWhere:\n- P = Loan Amount\n- R = Monthly interest rate (or Interest Rate/12)\n- n = Number of payments (or Tenure in months)\n\nHowever, a simpler and more commonly used method for calculating EMI is the \"Simple Formula\":\n\nEMI = (P * R) / (1 - (1 + R)^(-n))\n\nWhere:\n- P = Loan Amount\n- R = Monthly interest rate (or Interest Rate/12)\n- n = Number of payments (or Tenure in months)\n\nFor example, if you have a personal loan of \u20b950,000 with an annual interest rate of 12% and the tenure is 3 years (36 months), your EMI can be calculated using these formulas.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911758.401049
+    },
+    "16": {
+      "name": "Emi and  it calculated?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is EMI and how is it calculated?"
+        },
+        {
+          "role": "assistant",
+          "content": "EMI stands for Equated Monthly Installment, which is a payment method used to repay loans over time. It's commonly seen in personal loans, car loans, and other types of financing.\n\nTo calculate EMI, lenders use a formula that takes into account the loan amount, interest rate, and repayment term. The formula is:\n\nEMI = (P x R x (1 + R)^n) / ((1 + R)^n - 1)\n\nWhere:\n- P is the principal amount borrowed\n- R is the monthly interest rate (interest charged per month)\n- n is the number of installments (repayment term in months)\n\nHowever, most lenders use a simplified formula that assumes a fixed interest rate and equal monthly payments. In this case:\n\nEMI = (P x R) / (1 - (1 + R)^(-n))\n\nWhere:\n- P is the principal amount borrowed\n- R is the monthly interest rate (interest charged per month)\n- n is the number of installments (repayment term in months)\n\nFor example, if you borrow $10,000 with an annual interest rate of 12% and a repayment term of 24 months, your EMI would be calculated as follows:\n\nEMI = ($10,000 x 0.12/12) / (1 - (1 + 0.12/12)^(-24))\nEMI \u2248 $444.44 per month\n\nKeep in mind that this is a simplified explanation and actual calculations may vary depending on the lender's terms and conditions.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911779.8021677
+    },
+    "17": {
+      "name": "Hello",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I answer **only banking-related questions**.\n\nPlease ask about bank accounts, loans, EMI, deposits, or transfers.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765911802.7238772
+    },
+    "18": {
+      "name": "Give essay about the our prime mini...",
+      "messages": [
+        {
+          "role": "user",
+          "content": "give essay about the our prime minister"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I answer **only banking-related questions**.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "india savings in bank"
+        },
+        {
+          "role": "assistant",
+          "content": "In India, the process of saving money in a bank typically involves the following steps:\n\n1. **Opening an Account**: You can open a savings account at any public sector or private sector bank in India. You'll need to provide required documents such as identification proof (Aadhaar card, PAN card, or passport), address proof (rationalized caste certificate, electricity bill, or gas bill), and income proof (salary slip or pension proof).\n\n2. **Choosing the Right Account Type**: There are various types of savings accounts available in India, including:\n\t* **Basic Savings Account**: A basic account that offers a fixed interest rate on the balance.\n\t* **High-Interest Savings Account**: An account that offers a higher interest rate than a basic account.\n\t* **Senior Citizen Savings Account**: An account designed for senior citizens (60+ years old), offering a higher interest rate and some additional benefits.\n\n3. **Deposit Amounts**: You can deposit any amount you want into your savings account, from as little as \u20b91 to a large sum. You can also set up a fixed deposit or recurring deposits for regular amounts.\n\n4. **Interest Calculation**: The interest on your savings account is calculated daily and credited to your account on a quarterly or annual basis, depending on the type of account.\n\n5. **Account Maintenance Fees**: Some banks may charge an account maintenance fee if you don't meet certain criteria, such as maintaining a minimum balance or conducting a specified number of transactions.\n\n6. **Withdrawal and Transaction Limitations**: You can withdraw money from your savings account up to the limit set by the bank. However, excessive withdrawals (more than 3-4 times in a month) may attract penalties or interest rate reductions.\n\n7. **Taxation**: Interest earned on savings accounts is taxable and needs to be reported to the income tax authorities annually.\n\n**Interest Rates**: Bank interest rates in India vary among banks and can change over time. As of my knowledge cutoff, here are some approximate interest rates for savings accounts:\n\n* Public sector banks: 4-6% pa\n* Private sector banks: 5-7% pa\n\nPlease note that these rates may have changed since my knowledge cutoff date.\n\n**This is general information and not financial advice.**"
+        },
+        {
+          "role": "user",
+          "content": "What is CIBIL score?"
+        },
+        {
+          "role": "assistant",
+          "content": "A CIBIL (Creditor Information Bureau Limited) score is a three-digit number that represents an individual's creditworthiness and payment history. It's generated based on the information collected by CIBIL from various lending institutions, such as banks, financial institutions, and other creditors.\n\nThe CIBIL score ranges from 300 to 900 and is categorized into five levels:\n\n* Excellent (700-900)\n* Good (600-699)\n* Fair (500-599)\n* Poor (300-499)\n\nA higher CIBIL score indicates a better credit history, while a lower score may indicate difficulties in repaying debts or a history of missed payments. The CIBIL score can influence the interest rates offered to borrowers and can also impact their ability to obtain loans or credit.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "how many sbi bank users are there in india"
+        },
+        {
+          "role": "assistant",
+          "content": "As of my knowledge cutoff in 2023, SBI (State Bank of India) has a large customer base in India. According to the latest available data, SBI has over 533 million accounts under its various brands, including SBI, SBICard, and SBI Life.\n\nHowever, if we consider the total number of bank accounts held by all account holders across different banks, the largest bank in India, State Bank of India (SBI) holds approximately 27.4% market share. \n\nAs per the data from the Reserve Bank of India (RBI), the total number of bank accounts in India is over 1 billion. If SBI holds around 27.4% of these accounts, it would be approximately 272-280 million unique account holders.\n\nPlease note that this information may have changed since my knowledge cutoff date."
+        }
+      ],
+      "last_accessed": 1765912312.5450718
+    },
+    "19": {
+      "name": "The vardhaman college of engineerin...",
+      "messages": [
+        {
+          "role": "user",
+          "content": "tell me about the vardhaman college of engineering"
+        },
+        {
+          "role": "assistant",
+          "content": "Vardhman College of Engineering (VCET) is a private engineering college located in Gurgaon, Haryana, India. Here are some key facts about the college:\n\n1. **Establishment**: VCET was established in 2002 with the objective of providing quality technical education to students.\n2. **Accreditation**: The college is accredited by the National Board of Accreditation (NBA) and the All India Council for Technical Education (AICTE).\n3. **Courses**: VCET offers undergraduate and postgraduate courses in various fields of engineering, including:\n\t* Bachelor of Engineering (B.E.) in Computer Science and Engineering\n\t* Bachelor of Engineering (B.E.) in Electronics and Communication Engineering\n\t* Master of Technology (M.Tech) in Computer Science and Engineering\n\t* Master of Business Administration (M.B.A.)\n4. **Infrastructure**: The college has modern infrastructure, including well-equipped laboratories, libraries, and sports facilities.\n5. **Faculty**: The college has a team of experienced faculty members with expertise in their respective fields.\n6. **Placements**: VCET has a good placement record, with many students being placed in top companies like IBM, Microsoft, and Oracle.\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765912552.1810079
+    },
+    "20": {
+      "name": "The vardhaman college of engineerin",
+      "messages": [
+        {
+          "role": "user",
+          "content": "tell me about the vardhaman college of engineering"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765912836.0257406
+    },
+    "21": {
+      "name": "The india",
+      "messages": [
+        {
+          "role": "user",
+          "content": "tell me about the india"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "tell me about the vardhaman college of engineering"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "hello"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "What is CIBIL score?"
+        },
+        {
+          "role": "assistant",
+          "content": "A CIBIL (Credit Information Bureau India Limited) score is a three-digit credit rating given to individuals based on their credit history and behavior. It's used by lenders to assess an individual's creditworthiness and determine the likelihood of repayment.\n\nThe CIBIL score ranges from 300 to 900, with higher scores indicating better credit health. Here's a general breakdown of the CIBIL score range:\n\n- 300-550: Poor credit\n- 551-650: Fair credit\n- 651-700: Good credit\n- 701-750: Very good credit\n- 751-900: Excellent credit\n\nMaintaining a high CIBIL score can help individuals qualify for loans and credit at lower interest rates."
+        },
+        {
+          "role": "user",
+          "content": "telugu qoutes"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765913108.49797
+    },
+    "22": {
+      "name": "The indian culture and religions",
+      "messages": [
+        {
+          "role": "user",
+          "content": "tell me about the indian culture and religions"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765913147.3545656
+    },
+    "23": {
+      "name": "Give the loan details",
+      "messages": [
+        {
+          "role": "user",
+          "content": "give the loan details"
+        },
+        {
+          "role": "assistant",
+          "content": "I don't have specific loan details to share, as I'm a general banking assistant. However, I can provide some general information about loan types:\n\n1. **Types of Loans**:\n\t* Personal loans\n\t* Mortgage loans (home loans)\n\t* Business loans\n\t* Auto loans\n2. **Loan Characteristics**:\n\t* Interest rates and fees\n\t* Repayment terms (e.g., fixed, variable, or amortizing)\n\t* Loan amounts and credit limits\n3. **Requirements for Loans**:\n\t* Credit scores and histories\n\t* Income verification and proof of employment\n\t* Collateral requirements (for secured loans)\n\nPlease provide more specific information about the type of loan you're inquiring about, such as the loan amount or purpose.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "tell me about india"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1765978188.07182
+    },
+    "24": {
+      "name": "Tell me abot the banks in india",
+      "messages": [
+        {
+          "role": "user",
+          "content": "tell me abot the banks in india"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "types of banks in india"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "loans availlable in sbi banks in india"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "What is CIBIL score?"
+        },
+        {
+          "role": "assistant",
+          "content": "A CIBIL (Credit Information Bureau India Limited) score, also known as an Equifax credit score or Veda credit score, is a three-digit number that represents an individual's creditworthiness. It's calculated based on their credit history and payment behavior.\n\nIn India, the most widely used CIBIL score ranges from 300 to 850, with higher scores indicating better credit health. The scoring system considers various factors such as:\n\n* Payment history\n* Credit utilization\n* Length of credit history\n* Types of credits used\n* Credit inquiries\n\nA good CIBIL score can help you qualify for loans and credit cards at lower interest rates, while a poor score may lead to higher interest rates or loan rejections.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "What is EMI and how is it calculated?"
+        },
+        {
+          "role": "assistant",
+          "content": "EMI stands for Equated Monthly Installment, which is the monthly payment amount paid by a borrower to repay a loan. In other words, it's the amount of money an individual pays each month towards their debt.\n\nThe calculation of EMI typically involves two main components:\n\n1. Principal: This is the initial amount borrowed, also known as the loan principal.\n2. Interest: This is the interest charged on the loan over a specific period, usually a year.\n\nTo calculate the EMI, lenders use the formula:\n\nEMI = (P * R) / (1 - (1 + R)^(-n))\n\nWhere:\n- P = Principal amount\n- R = Monthly interest rate (annual interest rate divided by 12)\n- n = Number of monthly installments\n\nHowever, for most loans, a simpler formula is used:\n\nEMI = (P * r) / (1 - r)\n\nWhere:\n- P = Principal amount\n- r = Monthly interest rate (annual interest rate divided by 100 or annual interest rate / 12)\n\nAlternatively, some lenders use the 'Simple Interest' method for calculating EMI:\n\nEMI = Total Amount Due / Number of Installments\n\nFor example, if you borrowed Rs. 1,00,000 at an annual interest rate of 10% and want to repay it over 3 years (36 monthly installments), your EMI would be calculated using the above formulas or simple interest method.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "how many sbi bank users are there in india"
+        },
+        {
+          "role": "assistant",
+          "content": "As of my knowledge cutoff in 2023, SBI (State Bank of India) has a massive customer base in India. According to the latest available data, State Bank of India has approximately 440 million registered customers across its banking network.\n\nHowever, please note that this number may have changed since my knowledge cutoff date and might not reflect the current number.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "number of users of sbi bank"
+        },
+        {
+          "role": "assistant",
+          "content": "As of my knowledge cutoff in 2023, SBI Bank had approximately 31.9 crore (319 million) customers. However, please note that this information may have changed since then.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "tell me about the loans available"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "what is savings account"
+        },
+        {
+          "role": "assistant",
+          "content": "A savings account is a type of deposit account offered by banks that allows individuals to save money over time while earning interest on their deposits. Here are some key features of a savings account:\n\n1. **Interest earnings**: Savings accounts typically earn a higher interest rate compared to other types of accounts, such as checking accounts.\n2. **Liquidity**: Savings accounts are easily accessible, allowing you to withdraw your money when needed.\n3. **Low risk**: Savings accounts are usually insured by government agencies (e.g., FDIC in the US) or banks themselves, which means your deposits are protected up to a certain amount.\n4. **Limited transactions**: Some savings accounts may have restrictions on the number of withdrawals or transactions you can make per month.\n5. **No market risk**: Savings accounts are not subject to market fluctuations, so your principal amount is not affected by changes in investment markets.\n\nSavings accounts come in various types, such as:\n\n* Traditional savings account\n* High-yield savings account (HYSA)\n* Money market account (MMA)\n* Certificates of deposit (CDs)\n\nOverall, a savings account provides a safe and stable place to save your money while earning interest on your deposits."
+        }
+      ],
+      "last_accessed": 1766592364.520544
+    },
+    "25": {
+      "name": "A fixed deposit?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is a fixed deposit?"
+        },
+        {
+          "role": "assistant",
+          "content": "A fixed deposit, also known as a time deposit or term deposit, is a type of savings account offered by banks that earns a fixed interest rate for a specified period of time. The deposits are typically made for a specific duration, ranging from a few months to several years, and in return, the depositor receives a fixed interest rate on their principal amount.\n\nHere are some key characteristics of a fixed deposit:\n\n1. Fixed interest rate: The interest rate is fixed for the entire term of the deposit.\n2. Specified term: Deposits can be made for specific periods, such as 3 months, 6 months, 1 year, or more.\n3. Ladder feature: Some banks offer laddering features, where deposits can be made for multiple terms to create a staggered income stream.\n4. Principal protection: Fixed deposits often come with some level of principal protection, which ensures that the depositor's initial investment is safeguarded.\n\nFixed deposits are generally considered low-risk investments and are suitable for short-term savings or as part of a diversified investment portfolio.\n\nThis is general information and not financial advice."
+        },
+        {
+          "role": "user",
+          "content": "what is emi?"
+        },
+        {
+          "role": "assistant",
+          "content": "EMI stands for Equated Monthly Installment, which is the monthly payment amount made to repay a loan or credit. It's calculated by dividing the total loan amount into equal monthly installments, taking into account the interest rate and loan tenure.\n\nFor example, if you take a loan of \u20b910 lakhs with an EMI of \u20b92,000 per month for 5 years, the total interest paid will be approximately \u20b91,43,819 (based on a 9% interest rate), leaving you with a principal amount of \u20b98,86,181.\n\nEMIs can vary depending on factors such as loan tenure, interest rate, and repayment frequency."
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f I can answer **only banking-related questions**.\n\nPlease ask about:\n- Bank accounts\n- Loans & EMI\n- Deposits\n- NEFT / RTGS / IMPS\n\nThis is general information and not financial advice."
+        }
+      ],
+      "last_accessed": 1766849669.1316986
+    }
+  },
+  "active_chat_id": 25,
+  "next_chat_id": 26
+}
